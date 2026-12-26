@@ -73,7 +73,7 @@ EX:
 NOTE: Its very important to read through all the comments in the swapper contract you use to assure all needed variables are set and any external setter functions that are needed are implemented.
 
 ## HealthCheck
-Health Checks can be used by a strategy to assure automated reports are not unexpectedly reporting a loss or a extreme profit that a strategist doesn't expect.
+Health Checks can be used by a strategy to assure automated reports are not unexpectedly reporting a loss or an extreme profit that a strategist doesn't expect.
 
 It's important to note that the health check does not stop losses from being reported, rather will require manual intervention from 'management' for out of range losses or gains.
 
