@@ -84,7 +84,7 @@ The profit and loss ratios can adjusted by management through their specific set
 ## Apr Oracle
 For easy integration with on chain debt allocator's as well as off chain interfaces, strategist's can implement their own custom 'AprOracle'.
 
-The goal of the APR oracle to is to return the expected current APR the strategy is expecting to be earning given some `debtChange`.
+The goal of the APR oracle is to return the expected current APR the strategy is expecting to be earning given some `debtChange`.
 
 
 ## Report Triggers
